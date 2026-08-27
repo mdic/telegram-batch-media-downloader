@@ -1,0 +1,1 @@
+﻿Hi — I made improvements on branch dreampulsemap-automatic-winner (changed tmdb.py and find_channel.py). I can’t open a PR because I’m not a collaborator. Could you either merge the branch, grant push/PR access, or tell me how you’d prefer I submit these changes? Thanks.
